@@ -1,0 +1,9 @@
+¿Qué ocurre cuando ejecutas node server.js?
+Reouesta: Se inicia y queda escuchando peticiones en el puerto
+
+¿Qué mensaje aparece en la terminal?
+Reouesta: aparece Servidor ejecutándose en puerto 3000
+
+¿Qué sucede cuando visitas la ruta /estado?
+Reouesta: El navegador muestra en panntalla el json con los datos del servidor aparece,
+{"estado":"Servidor funcionando","servicio":"API comunitaria"}

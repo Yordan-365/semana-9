@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas funcionen de manera estable y segura porque las 
+comunidades dependen de ellas para comunicarse y acceder a servicios. Si el servidor se cae o es 
+inestable, las personas no pueden enviar mensajes, reportar problemas o recibir información 
+importante a tiempo. Esto genera desconfianza en la plataforma. La seguridad es clave para proteger 
+los datos personales de los usuarios. Un servidor inseguro puede ser atacado y robar información 
+sensible de la comunidad. Además, un servidor estable permite que más personas se conecten al mismo 
+tiempo sin que la plataforma se vuelva lenta. Por eso, mantener el servidor activo, con respaldos 
+y protección, garantiza que la comunidad confíe en la plataforma y la use de forma continua.

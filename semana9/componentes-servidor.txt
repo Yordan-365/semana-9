@@ -1,0 +1,14 @@
+Sistema operativo: Es la base del servidor. Gestiona el hardware, los procesos y los archivos. 
+En Codespaces usamos Linux Ubuntu. Sin SO no podría correr http://Node.js ni tu aplicación.
+
+Node.js: Es el entorno que ejecuta JavaScript fuera del navegador. Permite que tu archivo 
+server.js corra en el servidor. Interpreta el código y maneja peticiones HTTP con Express.
+
+Aplicación server.js: Es tu código. Define las rutas / y /estado y qué respuesta dar. Aquí 
+programaste la lógica de la API comunitaria que devuelve el JSON cuando alguien entra a la URL.
+
+Puerto: Es tu código. Define las rutas / y /estado y qué respuesta dar. Aquí programaste la 
+lógica de la API comunitaria que devuelve el JSON cuando alguien entra a la URL.
+
+Logs: Son los mensajes que muestra la terminal. El console.log() te dice "Servidor ejecutándose 
+en puerto 3000". Sirven para verificar que la app inició bien y para detectar errores.
